@@ -35,6 +35,8 @@ RUN apk add --no-cache \
   php85-mbstring \
   php85-mysqli \
   php85-openssl \
+  php85-pdo \
+  php85-pdo_mysql \
   php85-phar \
   php85-session \
   php85-tokenizer \
